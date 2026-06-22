@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-support-copilot"
+version = "0.1.0"
+description = "A customer-support copilot: intent + sentiment + urgency triage, KB retrieval, escalation routing, and grounded reply drafting."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Arturio Amorim Sobrinho" }]
+keywords = ["customer-support", "llm", "intent-classification", "rag", "triage", "ai"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
